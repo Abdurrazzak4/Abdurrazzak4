@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+  <title id="title">Abdurrazzak Saymaz</title><desc id="desc">IT Support, Networking and Security Operations. Indigo banner with a node diagram.</desc>
+  <defs>
+    <linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0c1426"/><stop offset="1" stop-color="#1c2350"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a5b4fc" opacity=".22"/></pattern>
+    <linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="248" rx="24" fill="url(#bg)" stroke="#4c6091"/>
+  <rect x="586" y="12" width="400" height="226" rx="20" fill="url(#dots)"/>
+  <rect x="50" y="46" width="44" height="4" rx="2" fill="url(#accent)"/>
+  <text x="106" y="54" fill="#a5f3fc" font-family="monospace" font-weight="700" font-size="17" letter-spacing="2">TECHNICAL PORTFOLIO</text>
+  <text x="50" y="116" fill="#f8fafc" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="44">Abdurrazzak Saymaz</text>
+  <text x="52" y="151" fill="#cbd5e1" font-family="DejaVu Sans, sans-serif" font-size="20">IT Support  ·  Networking  ·  Security Operations</text>
+  <path d="M52 179h475" fill="none" stroke="#475579"/>
+  <text x="52" y="206" fill="#a5f3fc" font-family="monospace" font-size="17">01  Diagnose</text>
+  <text x="213" y="206" fill="#c7d2fe" font-family="monospace" font-size="17">02  Verify</text>
+  <text x="351" y="206" fill="#c7d2fe" font-family="monospace" font-size="17">03  Document</text>
+  <g stroke="#8f9cf9" stroke-width="2" fill="none">
+    <path d="M706 77l84 48-84 51m84-51 86-46m-86 46 86 49m-86-49h-122" opacity=".65"/>
+    <path d="M876 79l52 46-52 49M706 77v99" opacity=".35" stroke-dasharray="4 8"/>
+    <circle cx="790" cy="125" r="35" stroke="#5eead4" opacity=".45"/><circle cx="790" cy="125" r="21" fill="#112c40" stroke="#5eead4"/>
+    <circle cx="706" cy="77" r="9" fill="#182449"/><circle cx="706" cy="176" r="9" fill="#182449"/><circle cx="876" cy="79" r="9" fill="#182449"/><circle cx="876" cy="174" r="9" fill="#182449"/>
+    <circle cx="928" cy="125" r="5" fill="#a5b4fc"/><circle cx="668" cy="125" r="5" fill="#a5b4fc"/>
+  </g>
+  <path d="m782 126 5 5 11-12" fill="none" stroke="#99f6e4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
